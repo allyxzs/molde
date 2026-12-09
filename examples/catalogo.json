@@ -1,0 +1,24 @@
+{
+  "name": "catalogo",
+  "seed": 702,
+  "tables": [
+    {
+      "name": "produtos",
+      "rows": 12,
+      "fields": [
+        {"name": "sku", "kind": "text", "prefix": "SKU-", "unique": true},
+        {"name": "categoria", "kind": "enum", "choices": ["Papelaria", "Casa", "Tecnologia"]},
+        {"name": "preco", "kind": "decimal", "min_value": 10, "max_value": 200}
+      ]
+    },
+    {
+      "name": "pedidos",
+      "rows": 30,
+      "fields": [
+        {"name": "produto_id", "kind": "reference", "reference_table": "produtos"},
+        {"name": "quantidade", "kind": "integer", "min_value": 1, "max_value": 5},
+        {"name": "estado", "kind": "enum", "choices": ["novo", "enviado", "entregue"]}
+      ]
+    }
+  ]
+}

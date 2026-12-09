@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 176" role="img" aria-labelledby="title desc">
+  <title id="title">Molde</title><desc id="desc">Duas formas sobrepostas em lilás e pêssego com o nome molde</desc>
+  <rect width="600" height="176" rx="32" fill="#211c2e"/>
+  <rect x="26" y="28" width="90" height="90" rx="23" fill="#aa8cff"/>
+  <rect x="61" y="62" width="90" height="90" rx="23" fill="#ffb985" fill-opacity=".9"/>
+  <text x="178" y="120" fill="#f7f0ff" font-family="Arial,sans-serif" font-weight="800" font-size="83" letter-spacing="-5">molde</text>
+  <circle cx="440" cy="110" r="8" fill="#ffb985"/>
+</svg>
